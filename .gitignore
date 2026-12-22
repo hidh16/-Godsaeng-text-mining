@@ -1,0 +1,5 @@
+DATA/
+*.pdf
+*.pptx
+.ipynb_checkpoints/
+.env
